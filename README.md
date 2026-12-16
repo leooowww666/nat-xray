@@ -84,7 +84,7 @@ curl -fsSL -o leocf.sh https://raw.githubusercontent.com/leooowww666/nat-xray/re
 - 在没有80、443等常见HTTP/HTTPS端口的情况，找到CF的回源端口，大概应该是在这个位置
 - https://dash.cloudflare.com/一串用户代码/你的域名/rules/overview?type=http_request_origin
 - 找到CF的回源证书位置，当然也可以不用，直接HTTP回源就是
-- https://dash.cloudflare.com/一串用户代码/你的域名/800211.xyz/ssl-tls/origin/origin-certificates
+- https://dash.cloudflare.com/一串用户代码/你的域名/ssl-tls/origin/origin-certificates
 
 ### NAT 环境
 
